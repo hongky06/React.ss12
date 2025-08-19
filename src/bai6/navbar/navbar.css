@@ -1,0 +1,6 @@
+#tren {
+  background-color: teal;
+  height: 20%;
+  text-align: center;
+  line-height: 20vh; /* Canh giữa văn bản theo chiều dọc */
+}

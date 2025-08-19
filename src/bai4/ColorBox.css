@@ -1,0 +1,22 @@
+div {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+p {
+  width: 200px;
+  height: 200px;
+  line-height: 200px; /* bằng chiều cao của p */
+  text-align: center;  
+}
+
+
+div p:first-child {
+  background-color: brown;
+}
+div p:nth-child(2) {
+  background-color: blue;
+}
+div p:nth-child(3) {
+  background-color: rgb(16, 202, 106);
+}

@@ -1,0 +1,12 @@
+#tong {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Đảm bảo container chiếm toàn bộ chiều cao màn hình */
+}
+main {
+  background-color: maroon;
+  height: 40%;
+  text-align: right; /* Đưa text "main" sang bên phải */
+  padding-right: 20px; /* Thêm khoảng cách từ mép phải */
+  line-height: 40vh; /* Canh giữa văn bản theo chiều dọc */
+}
